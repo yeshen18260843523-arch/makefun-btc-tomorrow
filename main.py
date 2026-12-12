@@ -2,7 +2,7 @@
 
 import os
 
-SENTENCE = "BTC closes at $46,500 tomorrow — every bounce dies under $47,900 as trapped $51,100 buyers keep selling into thin weekend bids."
+SENTENCE = "BTC closes at $46,800 tomorrow — Saturday's thin bids fade under $47,441 as trapped $51,100 buyers keep selling the recovery."
 
 
 def validate(text):
@@ -26,8 +26,8 @@ def validate(text):
         raise ValueError("entry must start with 'BTC closes at $'")
     if "tomorrow" not in text:
         raise ValueError("entry must contain 'tomorrow'")
-    if "$46,500" not in text:
-        raise ValueError("entry must carry the $46,500 target")
+    if "$46,800" not in text:
+        raise ValueError("entry must carry the $46,800 target")
     return True
 
 
